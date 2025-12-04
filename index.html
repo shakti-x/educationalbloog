@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gen-Z Knowledge Hub</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+        body{
+            background:#0d0d0d;
+            color:#fff;
+        }
+        header{
+            background:#181818;
+            padding:20px 10%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            border-bottom:1px solid #333;
+        }
+        header h1{
+            color:#ff7bf2;
+            font-size:30px;
+            letter-spacing:1px;
+        }
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin:0 12px;
+            font-size:16px;
+            transition:0.3s;
+        }
+        nav a:hover{
+            color:#ff7bf2;
+        }
+        .hero{
+            height:60vh;
+            background:url('https://images.unsplash.com/photo-1557682260-96773eb01377') center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+        .hero h2{
+            font-size:46px;
+            background:rgba(0,0,0,0.55);
+            padding:20px;
+            border-radius:12px;
+            backdrop-filter:blur(5px);
+        }
+        .section{
+            padding:60px 10%;
+        }
+        .section h2{
+            color:#ff7bf2;
+            font-size:32px;
+            margin-bottom:20px;
+        }
+        .blog-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(270px, 1fr));
+            gap:20px;
+        }
+        .post{
+            background:#181818;
+            border-radius:12px;
+            padding:20px;
+            border:1px solid #333;
+            transition:0.3s;
+        }
+        .post:hover{
+            transform:translateY(-5px);
+            border-color:#ff7bf2;
+        }
+        .tags span{
+            display:inline-block;
+            background:#2b2b2b;
+            padding:5px 12px;
+            border-radius:20px;
+            margin:5px;
+            font-size:13px;
+            border:1px solid #444;
+        }
+        .comment-box{
+            background:#181818;
+            padding:20px;
+            border-radius:12px;
+            border:1px solid #333;
+            max-width:600px;
+            margin:auto;
+        }
+        .comment-box input, .comment-box textarea{
+            width:100%;
+            padding:10px;
+            background:#0f0f0f;
+            border:1px solid #444;
+            border-radius:8px;
+            margin:10px 0;
+            color:#fff;
+        }
+        .comment-box button{
+            width:100%;
+            padding:12px;
+            font-size:18px;
+            background:#ff7bf2;
+            color:#000;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+        footer{
+            background:#181818;
+            margin-top:40px;
+            text-align:center;
+            padding:20px;
+            border-top:1px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gen-Z Knowledge Hub</h1>
+        <nav>
+            <a href="#tech">Tech</a>
+            <a href="#health">Health</a>
+            <a href="#finance">Finance</a>
+            <a href="#comments">Comments</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Learn. Explore. Grow. 🚀</h2>
+    </section>
+
+    <section class="section" id="tech">
+        <h2>💜 Technology</h2>
+        <div class="blog-grid">
+            <div class="post">
+                <h3>AI Trends in 2025</h3>
+                <p>Discover how AI is reshaping the world and Gen-G careers...</p>
+                <div class="tags"><span>AI</span><span>Future</span></div>
+            </div>
+            <div class="post">
+                <h3>Best Laptops for Students</h3>
+                <p>Your guide to budget-friendly powerful laptops.</p>
+                <div class="tags"><span>Devices</span><span>Guide</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="health">
+        <h2>💚 Health</h2>
+        <div class="blog-grid">
+            <div class="post">
+                <h3>Mental Health Matters</h3>
+                <p>Why Gen-G must prioritize mental wellness.</p>
+                <div class="tags"><span>Mental</span><span>Self-Care</span></div>
+            </div>
+            <div class="post">
+                <h3>Fitness Hacks for Busy Students</h3>
+                <p>Quick routines to stay energetic every day.</p>
+                <div class="tags"><span>Fitness</span><span>Lifestyle</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="finance">
+        <h2>💰 Finance</h2>
+        <div class="blog-grid">
+            <div class="post">
+                <h3>How to Start Saving Early</h3>
+                <p>Simple steps to financial freedom.</p>
+                <div class="tags"><span>Saving</span><span>Money</span></div>
+            </div>
+            <div class="post">
+                <h3>Crypto Basics</h3>
+                <p>Everything Gen-G needs to know before investing.</p>
+                <div class="tags"><span>Crypto</span><span>Investing</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="comments">
+        <h2>💬 Comment Section</h2>
+        <div class="comment-box">
+            <input type="text" placeholder="Your Name">
+            <textarea rows="4" placeholder="Write your comment..."></textarea>
+            <button>Post Comment</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Gen-Z Knowledge Hub | Stay Curious 💫</p>
+    </footer>
+</body>
+</html>
